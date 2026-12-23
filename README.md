@@ -1,4 +1,4 @@
-# Hi, I'm Matías 👋
+# Hi, I'm Matías
 
 **Founder of [Evangelicapp](https://evangelicapp.cl) · Backend & Automation Engineer · Santiago, Chile 🇨🇱**
 

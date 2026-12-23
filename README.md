@@ -1,6 +1,6 @@
 # Hi, I'm Matías
 
-**Founder of [Evangelicapp](https://evangelicapp.cl) · Backend & Automation Engineer · Santiago, Chile 🇨🇱**
+**Founder of [Evangelicapp](https://evangelicapp.cl) and [Monett](https://monett.cl)· Backend & Automation Engineer · Santiago, Chile 🇨🇱**
 
 I build software that removes manual work: SaaS platforms, automation pipelines and internal systems for real businesses.
 In 2026 I left my job as an Automation Analyst to build my own products full time.
